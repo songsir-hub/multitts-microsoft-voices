@@ -1,0 +1,22 @@
+# License (dual-track)
+
+## Voice binaries
+
+The four voices (Xiaoxiao / Yunxi / Aria / Guy) are **official Microsoft OneCore offline neural voices**. The voice binaries (`.dat`, `.bin`, `.INI`, `AppxManifest.xml`, `Tokens.xml`, etc.) are governed by **Microsoft's original terms**. This repo does **not** modify any voice content — it only repackages.
+
+## Repo packaging & docs
+
+The `README.md`, `LICENSE`, and the **packaging structure** of the two zips under `voices/` (gender split, `config.yaml` + `engines.yaml` top-level layout) are released under:
+
+- **GPL-3.0**
+
+Modify and commercial use allowed; keep this `LICENSE` and `README.md` when redistributing.
+
+## Downstream user obligations
+
+- Importing these zips into MultiTTS for personal use requires **no attribution or payment** to this repo.
+- If you redistribute modified zips, attach this `LICENSE` and `README`.
+
+---
+
+_Boya Software · 松朗 / Songsir | 2026-12-23_
